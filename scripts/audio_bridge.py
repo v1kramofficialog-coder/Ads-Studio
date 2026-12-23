@@ -59,7 +59,7 @@ def config(a):
         for k,v in env.items():
             print(f'{k} = {json.dumps(v, ensure_ascii=False)}')
     else:
-        env.update({k: '+k+' for k in names})
+        env.update({k: '${'+k+'}' for k in names})
         emit({'mcpServers': {'audio-ear': {'command':'uvx','args':args,'env':env}}})
 
 def install_check(a):
