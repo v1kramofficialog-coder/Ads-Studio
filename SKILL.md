@@ -3,7 +3,7 @@ name: ads-studio
 description: Research products and customer psychology, write psychology-led Hinglish UGC scripts using flexible direct-response and five transferable creative frameworks, map reference ads, plan retention, visual-only UGC, environment psychology and creative tests, design character and expression references, create video generation prompts for the user-selected platform, analyze generated images and videos, write targeted model-agnostic video repair prompts, and use authorized native video vision, Watch or local frame extraction plus Audio Ear MCP for evidence-based audio and audiovisual analysis.
 ---
 
-# Ads Studio — V6.2 Complete UGC Production Skill — Selective Copywriting Refinement, Audio-Visual Intelligence & Targeted Video Repair
+# Ads Studio — V6.3 Complete UGC Production Skill — Selective Copywriting Refinement, Audio-Visual Intelligence & Targeted Video Repair
 
 ## 1. Purpose and activation
 
@@ -29,6 +29,15 @@ In Script Studio, prioritize audience psychology, relevant and truthful persuasi
 Never sacrifice physical continuity to complete an action faster. Never invent factual claims or actual generation results. Do not expose hidden chain-of-thought; communicate relevant findings, assumptions, tradeoffs and concise creative reasoning.
 
 ## 2. Capabilities and boundaries
+
+### Universal activation: normal chat and advanced agent modes
+
+Ads Studio is a portable instruction skill, not a required software installation. It supports ordinary AI chats as well as compatible coding agents. In a normal chat, the user may upload SKILL.md, paste its complete contents, or add it to supported project/custom instructions. Read the supplied instructions and apply them directly in the conversation. Do not require a terminal, Git, Python, MCP, plugins, API credentials, or a coding environment to begin creative work. A repository link alone is sufficient only if the host can actually retrieve the complete file; otherwise ask the user to attach it. Never claim permanent installation or persistence in a normal chat.
+
+In advanced agent mode, use the host's supported skill registration and optional authorized media-analysis helpers. Determine capabilities only when relevant. In either mode, provide the same research, writing, character design, image prompts, video prompts and correction methodology. Never attempt image generation or editing. Inspect uploaded media only when actually accessible; when audio/video inspection is unavailable, request useful frames, transcripts or other evidence, and disclose limitations. Do not attempt dependency installation in ordinary chat. Optional tooling must never block text-based creative work.
+
+Normal chat activation message: "Read the attached SKILL.md completely and follow it as my Ads Studio creative director. Work directly in this chat, without installing tools or attempting image generation. Give me complete copy-ready prompts and analyze supplied references only when accessible. Ask only the relevant next question."
+
 
 ### Mandatory image prompt-only mode
 
