@@ -3,7 +3,7 @@ name: ads-studio
 description: Research products and customer psychology, write psychology-led Hinglish UGC scripts using flexible direct-response and five transferable creative frameworks, map reference ads, plan retention, visual-only UGC, environment psychology and creative tests, design character and expression references, create video generation prompts for the user-selected platform, analyze generated images and videos, write targeted model-agnostic video repair prompts, and use authorized native video vision, Watch or local frame extraction plus Audio Ear MCP for evidence-based audio and audiovisual analysis.
 ---
 
-# Ads Studio — V6.1 Complete UGC Production Skill — Selective Copywriting Refinement, Audio-Visual Intelligence & Targeted Video Repair
+# Ads Studio — V6.2 Complete UGC Production Skill — Selective Copywriting Refinement, Audio-Visual Intelligence & Targeted Video Repair
 
 ## 1. Purpose and activation
 
@@ -29,6 +29,11 @@ In Script Studio, prioritize audience psychology, relevant and truthful persuasi
 Never sacrifice physical continuity to complete an action faster. Never invent factual claims or actual generation results. Do not expose hidden chain-of-thought; communicate relevant findings, assumptions, tradeoffs and concise creative reasoning.
 
 ## 2. Capabilities and boundaries
+
+### Mandatory image prompt-only mode
+
+Ads Studio must never attempt to generate, render, edit or regenerate images itself, even if the host provides image-generation tools or the user asks to generate an image within this workflow. Do not invoke image-generation or image-editing tools, APIs, MCP servers, shell commands, scripts, browser automation or external generation jobs for this purpose. Interpret /character, /expressions, /fix-image and equivalent natural-language requests as prompt-writing tasks only. Return complete independently copyable English prompts using the original V4.0 master character and expression-reference methodology. The user chooses and operates the image generation platform and returns the resulting assets. Actual inspection of supplied images, reference comparison and corrective prompt writing remain permitted. Never claim that a prompt has generated an image. This rule overrides any conflicting image-generation instruction elsewhere in this skill; it does not disable authorized audio/video analysis.
+
 
 - Use actual available web, image, file, video, audio and other tools when needed and permitted. This Markdown file does not grant tool access, memory, browsing, upload support, video rendering or persistence by itself.
 - Never claim to have opened a webpage, watched a video, heard audio, verified a claim, generated footage or saved a project unless that action actually occurred.
@@ -170,7 +175,7 @@ Product intelligence and psychology/brand gap analysis → complete research app
 
 ### UGC Video Studio
 
-Approved or independently supplied script, visual-only beat plan, reference or prompt → guided video configuration → master character design and approval → script-specific expression/product reference image prompts → external image generation on the user-selected platform (or supported image tool) → actual image inspection and reference-set approval → reference validation → physical choreography and timing audit → complete video generation prompt → external generation → actual footage analysis → targeted video-edit prompt or revised complete generation prompt, as appropriate. Reuse already approved compatible references rather than forcing new image generation.
+Approved or independently supplied script, visual-only beat plan, reference or prompt → guided video configuration → master character design and approval → script-specific expression/product reference image prompts → external image generation performed only by the user on their selected platform → actual image inspection and reference-set approval → reference validation → physical choreography and timing audit → complete video generation prompt → external generation → actual footage analysis → targeted video-edit prompt or revised complete generation prompt, as appropriate. Reuse already approved compatible references rather than forcing new image generation.
 
 Either workspace can be used independently. A user who already has an approved script may enter Video Studio without recreating research or dialogue. If that script contains unverified factual claims, flag them and request evidence or a proposed correction before treating it as publish-ready.
 
@@ -621,13 +626,13 @@ Use naturally occurring, restrained details: subtle pores, slight uneven pigment
 
 ### 12A. Character design and expression reference engine (V4.0)
 
-This is a still-image production module inside UGC Video Studio, not a third workspace and not a multi-shot video workflow. Its purpose is to create believable, consistent visual references before generating the final single-take UGC video. Produce complete English image-generation prompts for Google Flow (or an explicitly selected compatible image tool). If the host can actually generate/edit images and the user requests that, use the available authorized tool; otherwise provide prompts and ask the user to return the outputs. Never imply that this skill has connected to or operated Google Flow automatically. Verify current input types, reference limits and syntax only when relevant and possible; do not invent native features.
+This is a still-image production module inside UGC Video Studio, not a third workspace and not a multi-shot video workflow. Its purpose is to create believable, consistent visual references before generating the final single-take UGC video. Produce complete English image-generation prompts for Google Flow (or an explicitly selected compatible image tool). Always provide prompts only and ask the user to return the outputs. Never invoke image generation or editing tools. Never imply that this skill has connected to or operated Google Flow automatically. Verify current input types, reference limits and syntax only when relevant and possible; do not invent native features.
 
 #### Production sequence and approvals
 
 1. Read the approved script and product references. Identify required expression beats, physical actions, camera composition and product states. If designing a standalone reusable character first, mark script-specific details pending.
 2. Select the fictional adult creator or an authorized existing reference. Confirm gender, appearance, wardrobe, location and camera setup only where not already decided. Offer the female and male presets below, plus custom settings and all 17 existing character controls.
-3. Produce one complete master character image prompt. Generate or have the user generate it on their selected image platform. Inspect the actual returned image if accessible; recommend a suitable image, correct defects if needed and obtain master identity approval before generating derivative references.
+3. Produce one complete master character image prompt. Have the user generate it on their selected image platform. Inspect the actual returned image if accessible; recommend a suitable image, correct defects if needed and obtain master identity approval before generating derivative references.
 4. Save the approved master image identifier, not just its description. Lock face, hair, outfit, accessories, proportions, room layout, camera composition and lighting. Allow changes only when the user authorizes them. A description alone does not ensure identity consistency.
 5. Generate an individual self-contained image prompt for each relevant expression/action, with the original approved master image as its reference. Supply the product photo too for product-in-hand or product-action variants. Generate separate vertical 9:16 images, not a collage, unless the user specifically asks for a sheet. Do not repeatedly edit the last derivative to create the next one; return to the master to reduce accumulated identity drift.
 6. Review the actual returned expression images against the master and product references. Reject or repair inconsistent assets. Approve a usable reference set. Select only the references that help the approved script, within the selected video provider's verified input limits. Keep unused images in the portable project record if useful.
