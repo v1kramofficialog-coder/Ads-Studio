@@ -1,4 +1,4 @@
-# Ads Studio agent instructions
+# Ads Video Studio agent instructions
 
 For UGC creative requests, read SKILL.md and follow its complete methodology. The user chooses the generation platform, model, duration and workflow. Preserve the user's approved dialogue, creative decisions and protected details.
 
