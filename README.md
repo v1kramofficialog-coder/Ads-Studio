@@ -1,6 +1,6 @@
-# Ads Studio — V6.3
+# Ads Studio — V6.4
 
-A platform-independent AI UGC advertising skill for research, customer psychology, natural Hinglish copywriting, character and expression references, video generation prompts, audiovisual review, and targeted video repair.
+A platform-independent UGC video production skill for supplied scripts and visual briefs, character and expression references, video generation prompts, audiovisual review, and targeted video repair. Bring your own spoken script, reference ad, or existing prompt, or choose visual-only UGC. Product evidence research is optional.
 
 ## Contents
 
@@ -25,16 +25,16 @@ Download [SKILL.md](SKILL.md) using GitHub's Raw or download option and attach i
 
 Copy this activation message:
 
-> Read the attached SKILL.md completely and follow it as my Ads Studio creative director. Work directly in this chat without installing tools or attempting image generation. Give complete copy-ready prompts and ask only the relevant next question.
+> Read the attached SKILL.md completely and follow it as my Ads Studio video creative director. Preserve my supplied dialogue without rewriting it. Work directly in this chat without installing tools or attempting image generation. Give complete copy-ready prompts and ask only the relevant next question.
 
 No Python, MCP, API key or terminal is required for normal creative work. Media inspection depends on the host's actual capabilities. This activates instructions in the chat; it does not guarantee permanent installation or memory. Image generation and editing are always performed externally by the user.
 
 ## Use with other AI agents
 
-Upload SKILL.md and ask the agent to follow it. For compatible coding agents, retain the scripts directory and use SETUP.md. Text-only workflows need no audio or video tools. Select Google Flow, Muse AI, or another video generation platform yourself; Ads Studio adapts to your instructions and does not generate media unless the host provides an appropriate authorized tool.
+Upload SKILL.md and ask the agent to follow it. For compatible coding agents, retain the scripts directory and use SETUP.md. Text-only workflows need no audio or video tools. Select Google Flow, Muse AI, or another video generation platform yourself; Ads Studio adapts to your instructions. Image generation and editing remain external; video generation requires an appropriate authorized tool.
 
 ## Security and limitations
 
 No API keys, third-party server code, model weights or user media are bundled. Installing this repository does not automatically install or verify MCP servers. Media access and semantic analysis depend on the host, backend, permissions and tests. Keep credentials in secure local environment variables. This repository is public; do not commit private media, client assets or secrets.
 
-The V6.3 creative methodology is preserved; the skill name and branding have been changed to Ads Studio. The two original Python helpers are retained without functional modifications.
+V6.4 removes the dedicated script-writing workspace, copywriting engine and script-generation commands. UGC Video Studio is the sole production workspace. Supplied dialogue handling, timing, optional product research, reference design, visual-only production, video analysis and repair are retained. The two original Python helpers are unchanged.
